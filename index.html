@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alien Immigration Portal</title>
+    <link rel="stylesheet" href="alien.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-brand">Galactic Immigration</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Portal</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <main>
+      <div class="welcome-text">
+        <h1>Welcome to the Solar System</h1>
+        <p>Register here before beginning your exploration of Earth!</p>
+      </div>
+      <form id="alienForm">
+        <div class="form-group">
+          <label for="planetName">Planet Name:</label>
+          <input type="text" id="planetName" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="antennaCount">Antenna Count:</label>
+          <input type="number" id="antennaCount" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="alienId">Alien ID:</label>
+          <input
+            type="text"
+            id="alienId"
+            placeholder="ZOR-XY_9999@UFO"
+            required
+          />
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="phrase">Favorite Human Phrase:</label>
+          <input type="text" id="phrase" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="landingDate">Landing Date:</label>
+          <input type="date" id="landingDate" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="vehicleType">Vehicle Type:</label>
+          <select id="vehicleType" required>
+            <option value="">--Select Vehicle--</option>
+            <option value="Spaceship">Spaceship</option>
+            <option value="Wormhole Cruiser">Wormhole Cruiser</option>
+            <option value="Teleport Pod">Teleport Pod</option>
+            <option value="Photon Skater">Photon Skater</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="universe">Universe:</label>
+          <select id="universe" required>
+            <option value="">--Select Universe--</option>
+            <option value="Milky Way">Milky Way</option>
+            <option value="Andromeda">Andromeda</option>
+            <option value="Messier 87">Messier 87</option>
+            <option value="Parallel X">Parallel X</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="galaxy">Galaxy:</label>
+          <select id="galaxy" required>
+            <option value="">--Select Galaxy--</option>
+            <option value="Alpha Prime">Alpha Prime</option>
+            <option value="Gamma Delta">Gamma Delta</option>
+            <option value="Xenon Cluster">Xenon Cluster</option>
+            <option value="Nebula 9">Nebula 9</option>
+          </select>
+        </div>
+
+        <button type="submit">Register</button>
+      </form>
+    </main>
+    <footer>
+      <p>© 3025 Galactic Immigration Bureau</p>
+    </footer>
+
+    <script src="alien.js"></script>
+  </body>
+</html>
